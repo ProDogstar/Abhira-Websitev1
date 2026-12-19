@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abhira Partner Network – Villas, Farmhouses &amp; Holiday Homes</title>
+<meta name="claude:search" content="Marketing website for Abhira, a partner network of villas, farmhouses, apartments, holiday homes and resorts. Visitors browse stays by season and mood and send an enquiry as a guest or as a property owner. Scenic full-bleed landscape backgrounds; resembles a boutique holiday-stay agency site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+:root{--ink:#1d2a26;--cream:#faf6ee;--gold:#c9a15a;--gold2:#e4c98f;--green:#24463c;--muted:#5d6b66;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.1;margin:0 0 .4em;font-weight:600}
+h1{font-size:clamp(2.6rem,8vw,5.2rem)}h2{font-size:clamp(2rem,5vw,3.2rem)}h3{font-size:1.6rem}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.bg{background-size:cover;background-position:center;position:relative;color:#fff}
+.bg::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,18,.35),rgba(10,20,18,.65))}
+.bg>*{position:relative}
+section{padding:84px 0}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.75rem;color:var(--gold2);font-weight:600;margin-bottom:12px}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:env(safe-area-inset-top,0px);transition:.3s}
+nav.solid{background:rgba(24,44,38,.96)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:700;color:#fff;text-decoration:none;letter-spacing:.04em}
+.logo span{color:var(--gold2)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:#fff;text-decoration:none;font-size:.92rem}
+.btn{display:inline-block;background:var(--gold);color:#1b1b14;padding:14px 28px;border-radius:50px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit;transition:.25s}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1.5px solid #fff;color:#fff}.btn.ghost:hover{background:#fff;color:var(--ink)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
+@media(max-width:760px){.burger{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;background:rgba(24,44,38,.97);flex-direction:column;padding:20px;gap:18px}.links.open{display:flex}}
+#home{min-height:100vh;display:flex;align-items:center;padding-top:90px}
+#home p.lead{font-size:1.15rem;max-width:560px;color:#f1ece0}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:46px}
+.stats b{display:block;font-family:"Cormorant Garamond",serif;font-size:2.2rem;color:var(--gold2)}
+.stats small{font-size:.8rem;opacity:.85}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(30,40,35,.08)}
+.card .ic{font-size:1.9rem;margin-bottom:10px}
+.card p{color:var(--muted);margin:0}
+.center{text-align:center;max-width:640px;margin:0 auto 44px}
+.center p{color:var(--muted)}
+.bg .center p{color:#eee}
+.filters{display:flex;flex-direction:column;gap:12px;align-items:center;margin-bottom:34px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+.row span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.chip{border:1.5px solid #cfc6b2;background:#fff;border-radius:40px;padding:8px 18px;cursor:pointer;font:inherit;font-size:.9rem}
+.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+.props{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.prop{height:380px;border-radius:20px;overflow:hidden;background-size:cover;background-position:center;color:#fff;display:flex;align-items:flex-end;position:relative;transition:.35s}
+.prop::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(8,16,14,.85))}
+.prop:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.prop div{position:relative;padding:22px}
+.prop h3{margin-bottom:4px}.prop p{font-size:.9rem;margin:0 0 12px;color:#e9e4d8}
+.tag{display:inline-block;font-size:.7rem;background:rgba(255,255,255,.2);border-radius:20px;padding:3px 10px;margin:0 4px 4px 0;text-transform:capitalize}
+.note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:26px}
+.empty{text-align:center;color:var(--muted);display:none;grid-column:1/-1}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.glass{background:rgba(255,255,255,.95);color:var(--ink);border-radius:22px;padding:30px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.tabs{display:flex;gap:8px;margin-bottom:20px}
+.tabs button{flex:1}
+form label{display:block;font-size:.82rem;font-weight:600;margin:14px 0 5px}
+input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #d8d0bd;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+form .btn{width:100%;margin-top:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+.thanks{display:none;text-align:center;padding:20px 0}
+ul.tick{list-style:none;padding:0}ul.tick li{padding-left:30px;position:relative;margin-bottom:12px}
+ul.tick li::before{content:"✓";position:absolute;left:0;color:var(--gold2);font-weight:700}
+footer{background:#14241f;color:#cfd8d3;padding:56px 0 30px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:34px}
+footer a{text-decoration:none;display:block;margin-bottom:8px}footer a:hover{color:var(--gold2)}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.soc a{border:1px solid #3d544b;border-radius:40px;padding:8px 16px;font-size:.88rem;margin:0}
+.copy{text-align:center;font-size:.8rem;opacity:.6;margin-top:36px;grid-column:1/-1}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.rv{opacity:0;transform:translateY(24px);transition:1s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+<a class="logo" href="#home">Abhira<span>.</span></a>
+<button class="burger" id="bg" aria-label="Menu">☰</button>
+<div class="links" id="lk"><a href="#home">Home</a><a href="#about">About Us</a><a href="#network">Our Network</a><a class="btn" href="#partner" style="padding:9px 20px">Partner With Us</a></div>
+</div></nav>
+
+<header id="home" class="bg" data-scene="sunrise"><div class="wrap">
+<div class="eyebrow">Abhira Partner Network</div>
+<h1>Your next escape,<br>handpicked.</h1>
+<p class="lead">Villas, farmhouses, apartments, holiday homes and resorts, all from owners we know personally. Tell us the season and the mood, and we’ll find the place.</p>
+<div class="cta"><a class="btn" href="#network">Explore Stays</a><a class="btn ghost" href="#partner">Plan My Holiday</a></div>
+<div class="stats"><div><b>5</b><small>Kinds of stays</small></div><div><b>Verified</b><small>Partner owners</small></div><div><b>1 chat</b><small>To plan it all</small></div></div>
+</div></header>
+
+<section id="vision"><div class="wrap">
+<div class="center rv"><div class="eyebrow" style="color:var(--gold)">What we do</div><h2>One network. Every kind of getaway.</h2><p>Abhira connects travellers with trusted property owners, so you skip the endless searching and book a stay that actually matches how you want to feel.</p></div>
+<div class="grid3">
+<div class="card rv"><div class="ic">🏡</div><h3>Our Vision</h3><p>To be the most trusted name in holiday stays, where every guest feels at home and every owner is treated as a partner.</p></div>
+<div class="card rv"><div class="ic">🤝</div><h3>Personal Matching</h3><p>Share your dates, group and mood. We suggest places from our network instead of a list of hundreds.</p></div>
+<div class="card rv"><div class="ic">✅</div><h3>Trusted Owners</h3><p>Every property comes from a partner we know, with honest photos, fair pricing and real support.</p></div>
+</div></div></section>
+
+<section id="about" class="bg" data-scene="forest"><div class="wrap split">
+<div class="rv"><div class="eyebrow">About Us</div><h2>Built on relationships, not listings.</h2>
+<p>Abhira began with a simple idea: the best holiday homes are rarely found on the first page of a website. They’re found through people who know the owner, the road and the view.</p>
+<p>Today we bring those people together, bringing guests who want an easy, genuine getaway and owners who want their property cared for and filled with the right visitors.</p></div>
+<div class="glass rv"><h3>Why guests choose Abhira</h3>
+<ul class="tick" style="color:var(--ink)"><li style="--c:0">Stays for every season, from hill villas to beach resorts</li><li>Options for families, couples, friends and quiet retreats</li><li>A real person who answers your questions</li><li>Clear pricing, no hidden surprises</li></ul></div>
+</div></section>
+
+<section id="network"><div class="wrap">
+<div class="center rv"><div class="eyebrow" style="color:var(--gold)">Our Network</div><h2>Find a stay for your season &amp; mood</h2><p>Pick when you’re travelling and how you want to feel. We’ll show the kinds of stays that fit.</p></div>
+<div class="filters">
+<div class="row" id="fs"><span>Season</span><button class="chip on" data-v="all">Any</button><button class="chip" data-v="summer">☀️ Summer</button><button class="chip" data-v="monsoon">🌧️ Monsoon</button><button class="chip" data-v="winter">❄️ Winter</button></div>
+<div class="row" id="fm"><span>Mood</span><button class="chip on" data-v="all">Any</button><button class="chip" data-v="family">Family</button><button class="chip" data-v="romantic">Romantic</button><button class="chip" data-v="friends">Friends</button><button class="chip" data-v="peaceful">Peaceful</button></div>
+</div>
+<div class="props" id="props"></div>
+<p class="empty" id="empty">No exact match. Send us an enquiry and we’ll find something from the wider network.</p>
+<p class="note">Showing sample categories. Individual property listings will be added with the Abhira team.</p>
+</div></section>
+
+<section id="partner" class="bg" data-scene="dusk"><div class="wrap split">
+<div class="rv"><div class="eyebrow">Partner With Us</div><h2>Looking for a stay? Or own one?</h2>
+<p>Whether you’re planning a holiday or want your villa, farmhouse or resort to reach more guests, send a short note. We reply personally, usually within a day.</p>
+<ul class="tick"><li>Guests: tell us where, when and who’s coming</li><li>Owners: join a trusted network of partner properties</li><li>No fees to enquire, and no obligation</li></ul></div>
+<div class="glass rv">
+<div class="tabs"><button class="chip on" data-t="guest" type="button">I want a stay</button><button class="chip" data-t="owner" type="button">I own a property</button></div>
+<form id="f">
+<label for="n">Your name</label><input id="n" required autocomplete="name">
+<div class="two"><div><label for="p">Phone / WhatsApp</label><input id="p" type="tel" required autocomplete="tel"></div><div><label for="e">Email (optional)</label><input id="e" type="email" autocomplete="email"></div></div>
+<div id="g">
+<div class="two"><div><label for="d">Destination</label><input id="d" placeholder="e.g. Lonavala, Goa"></div><div><label for="gs">Guests</label><input id="gs" type="number" min="1" placeholder="No. of guests"></div></div>
+<div class="two"><div><label for="dt">Travel dates</label><input id="dt" placeholder="e.g. 20–23 Jan"></div><div><label for="md">Mood</label><select id="md"><option>Family time</option><option>Romantic</option><option>Friends getaway</option><option>Peace &amp; quiet</option></select></div></div>
+</div>
+<div id="o" style="display:none">
+<div class="two"><div><label for="pt">Property type</label><select id="pt"><option>Villa</option><option>Farmhouse</option><option>Apartment</option><option>Holiday home</option><option>Resort</option></select></div><div><label for="lc">Location</label><input id="lc" placeholder="City / area"></div></div>
+</div>
+<label for="m">Message (optional)</label><textarea id="m" rows="3" placeholder="Anything else we should know?"></textarea>
+<button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+</form>
+<div class="thanks" id="th"><h3>Thank you!</h3><p>WhatsApp should have opened with your details. Just press send and we’ll be in touch.</p></div>
+</div></div></section>
+
+<footer><div class="wrap">
+<div><a class="logo" href="#home">Abhira<span>.</span></a><p style="margin-top:8px">A partner network of villas, farmhouses, apartments, holiday homes and resorts.</p></div>
+<div><b>Explore</b><br><br><a href="#home">Home</a><a href="#about">About Us</a><a href="#network">Our Network</a><a href="#partner">Partner With Us</a></div>
+<div><b>Follow &amp; Chat</b><br><br><div class="soc"><a href="#" id="s-ig" target="_blank" rel="noopener">Instagram</a><a href="#" id="s-wa" target="_blank" rel="noopener">WhatsApp</a><a href="#" id="s-fb" target="_blank" rel="noopener">Facebook</a><a href="#" id="s-x" target="_blank" rel="noopener">Twitter</a></div></div>
+<div class="copy">© 2026 Abhira Partner Network. Website by ProDG Corp.</div>
+</div></footer>
+<a class="wa" id="waf" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script>
+// ===== EDIT THESE =====
+var WA="919999999999";
+var SOCIAL={ig:"https://instagram.com/abhira",fb:"https://facebook.com/abhira",x:"https://twitter.com/abhira"};
+// ======================
+var waBase="https://wa.me/"+WA;
+document.getElementById("s-ig").href=SOCIAL.ig;document.getElementById("s-fb").href=SOCIAL.fb;document.getElementById("s-x").href=SOCIAL.x;
+document.getElementById("s-wa").href=waBase;document.getElementById("waf").href=waBase+"?text="+encodeURIComponent("Hi Abhira, I’d like to know more about your stays.");
+
+// Scenic backgrounds drawn as inline SVG (swap with real photos later)
+var S={
+sunrise:["#2b4a6b","#f2a65a","#ffd9a0",["#5d6f86","#3b5565","#1f3b3a"],0],
+forest:["#1c3b3a","#6e9a7e","#e8e3b8",["#35645a","#244d45","#12332e"],1],
+dusk:["#2a2350","#c8607a","#ffc49a",["#4a3a6b","#2e2650","#171335"],2],
+hills:["#6fb1d6","#e8f3f7","#fff3c4",["#8fb8a0","#5f9a78","#3a7557"],0],
+beach:["#4aa6d1","#fbe4b8","#fff1b8",["#2e8fb8","#1b7aa5","#e9cf9a"],3],
+farm:["#8cc3e0","#f6eed0","#fff1a8",["#a7c96a","#7fae4e","#5c8f3a"],0],
+city:["#243b6b","#f09a6a","#ffd7a8",["#2a3558","#1c2646","#101831"],4],
+monsoon:["#4d6470","#9fb3b8","#d8e0e0",["#4f7a65","#376652","#244f3f"],1]
+};
+function scene(k){var c=S[k],W=1200,H=800,g="",i,y,p;
+for(i=0;i<3;i++){y=430+i*95;p="M0 "+H+"V"+y;
+if(c[4]===3&&i==0){p="M0 "+H+"V560";for(var x=0;x<=W;x+=100)p+="Q"+(x+50)+" "+(540+(x/100%2?30:-10))+" "+(x+100)+" 560";}
+else if(c[4]===4){p="M0 "+H;for(var b=0;b<W;b+=60+i*20){var h=y-(i*30)-((b*7+i*53)%160);p+="V"+(h+160)+"H"+b+"V"+(h+160)+"V"+h+"H"+(b+55+i*20);}p+="V"+H;}
+else{for(var x=0;x<=W;x+=150)p+="Q"+(x+75)+" "+(y-70-((x*(i+3))%90))+" "+(x+150)+" "+(y-((x*5+i*40)%60));}
+p+="V"+H+"Z";g+='<path d="'+p+'" fill="'+c[3][i]+'"/>';
+if(c[4]===1&&i==2){for(x=40;x<W;x+=70)g+='<path d="M'+x+" "+(y+80)+"l18 -90 18 90z M"+(x+3)+" "+(y+30)+"l15 -80 15 80z"+'" fill="#0b241f" opacity=".6"/>';}}
+var s='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+W+" "+H+'" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+c[0]+'"/><stop offset="1" stop-color="'+c[1]+'"/></linearGradient></defs><rect width="1200" height="800" fill="url(#a)"/><circle cx="'+(300+k.length*90)+'" cy="330" r="70" fill="'+c[2]+'" opacity=".9"/>'+g+"</svg>";
+return"url(\"data:image/svg+xml,"+encodeURIComponent(s)+"\")";}
+document.querySelectorAll("[data-scene]").forEach(function(e){e.style.backgroundImage=scene(e.dataset.scene)});
+
+var P=[
+["Hilltop Villas","Private villas with valley views, cool air and quiet evenings.","hills","summer winter","romantic peaceful family"],
+["Farmhouses","Open lawns, home-cooked meals and room for the whole group.","farm","monsoon winter summer","family friends peaceful"],
+["City Apartments","Comfortable, central and ready for short breaks or longer stays.","city","summer monsoon winter","family friends"],
+["Holiday Homes","Homely second-homes for relaxed weeks away from routine.","sunrise","summer winter","family peaceful"],
+["Beachside Resorts","Sea breeze, pools and sunsets, with everything taken care of.","beach","winter summer","romantic friends family"],
+["Forest Retreats","Rain on the leaves, birdsong and slow mornings in green.","monsoon","monsoon","peaceful romantic"]
+];
+var box=document.getElementById("props");
+P.forEach(function(p){var d=document.createElement("div");d.className="prop rv";d.dataset.s=p[3];d.dataset.m=p[4];d.style.backgroundImage=scene(p[2]);
+d.innerHTML="<div><h3>"+p[0]+"</h3><p>"+p[1]+"</p>"+p[4].split(" ").map(function(t){return'<span class="tag">'+t+"</span>"}).join("")+'<br><a class="btn" style="padding:9px 20px;font-size:.88rem;margin-top:8px" href="#partner">Enquire</a></div>';box.appendChild(d)});
+var fs="all",fm="all";
+function filt(){var n=0;box.querySelectorAll(".prop").forEach(function(e){var ok=(fs=="all"||e.dataset.s.split(" ").indexOf(fs)>-1)&&(fm=="all"||e.dataset.m.split(" ").indexOf(fm)>-1);e.style.display=ok?"":"none";if(ok)n++});document.getElementById("empty").style.display=n?"none":"block"}
+function bind(id,cb){document.getElementById(id).addEventListener("click",function(e){var b=e.target.closest(".chip");if(!b)return;this.querySelectorAll(".chip").forEach(function(c){c.classList.remove("on")});b.classList.add("on");cb(b.dataset.v)})}
+bind("fs",function(v){fs=v;filt()});bind("fm",function(v){fm=v;filt()});
+
+var type="guest";
+document.querySelector(".tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;type=b.dataset.t;this.querySelectorAll("button").forEach(function(c){c.classList.remove("on")});b.classList.add("on");document.getElementById("g").style.display=type=="guest"?"":"none";document.getElementById("o").style.display=type=="owner"?"":"none"});
+function v(i){return document.getElementById(i).value.trim()}
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+var t=type=="guest"?"*New guest enquiry*%0A":"*New property owner registration*%0A";
+var L=["Name: "+v("n"),"Phone: "+v("p"),"Email: "+v("e")];
+if(type=="guest")L.push("Destination: "+v("d"),"Guests: "+v("gs"),"Dates: "+v("dt"),"Mood: "+v("md"));else L.push("Property: "+v("pt"),"Location: "+v("lc"));
+L.push("Message: "+v("m"));
+var url=waBase+"?text="+t+encodeURIComponent(L.join("\n"));
+window.open(url,"_blank");this.style.display="none";document.querySelector(".tabs").style.display="none";document.getElementById("th").style.display="block"});
+
+var nav=document.getElementById("nav"),lk=document.getElementById("lk");
+function sc(){nav.classList.toggle("solid",scrollY>40)}sc();addEventListener("scroll",sc,{passive:true});
+document.getElementById("bg").onclick=function(){lk.classList.toggle("open")};lk.onclick=function(){lk.classList.remove("open")};
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+</script>
+</body>
+</html>
